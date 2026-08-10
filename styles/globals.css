@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #ffffff;
+  background-color: #050816;
+  --border: 202 24% 18%;
+  --input: 224 25% 15%;
+  --ring: 241 100% 80%;
+  --background: 228 27% 6%;
+  --foreground: 100 100% 100%;
+  --primary: 244 67% 62%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 260 95% 67%;
+  --secondary-foreground: 100 100% 100%;
+  --muted: 220 17% 49%;
+  --muted-foreground: 210 16% 58%;
+  --accent: 275 79% 75%;
+  --accent-foreground: 100 100% 100%;
+  --card: 226 20% 10%;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    min-height: 100%;
+    background: radial-gradient(circle at top, rgba(109, 94, 245, 0.12), transparent 32%), #050816;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    text-rendering: optimizeLegibility;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  input,
+  button,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    background: rgba(17, 24, 39, 0.8);
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    backdrop-filter: blur(22px);
+  }
+}
